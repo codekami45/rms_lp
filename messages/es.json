@@ -1,0 +1,124 @@
+{
+  "hero": {
+    "eyebrow": "Simulador Cuantitativo de Gestión de Riesgo",
+    "headline": "Las matemáticas que tu broker no te enseña",
+    "subheadline": "Conoces la sensación. Llega una racha de pérdidas. Tu tamaño de posición crece. Las reglas que te habías puesto desaparecen. Y la cuenta que tardaste meses en construir se destruye en una sesión.",
+    "body": "ARGOS cuantifica tus puntos ciegos — tilt, trading de venganza, sobreconfianza, miedo — y calcula tu tamaño de posición óptimo antes de cada operación. No después del daño. Antes.",
+    "sweetSpot": "Máximo crecimiento. Mínima probabilidad de ruina. Ese es el sweet spot.",
+    "ctaPrimary": "Únete al Founders Club →",
+    "ctaSecondary": "Descubre Cómo Funciona ↓"
+  },
+  "problem": {
+    "title": "A Nadie le Importa Tu Capital",
+    "block1Title": "La Mentira de la Industria",
+    "block1Body": "Los gurús del trading te venden estrategias. Los brokers te venden apalancamiento. Los servicios de señales te venden entradas. Pero nadie — absolutamente nadie — te vende un sistema para proteger tu capital. Porque tus pérdidas son sus ingresos.",
+    "block2Title": "El Patrón Que Conoces Demasiado Bien",
+    "block2Body": "Te dices \"voy a arriesgar un 2% por operación.\" Entonces llega una racha de pérdidas. Doblas tu tamaño para recuperar. Te saltas el stop loss \"solo esta vez.\" Tres horas después, estás mirando una cuenta reventada preguntándote qué ha pasado. Esto no es un problema de estrategia. Es un problema de gestión de riesgo. Y ningún diario, hoja de cálculo ni vídeo de YouTube lo va a resolver.",
+    "block3Title": "El Cementerio de Prop Firms",
+    "block3Body": "El 90-95% de las evaluaciones de prop firms acaban en fracaso. No porque los traders no encuentren buenas entradas — sino porque violan reglas de drawdown en momentos de presión emocional. Pagaste €500 por una evaluación de cuenta fondeada. La reventaste en la semana 2. ¿Te suena?",
+    "block4Title": "Lo Que Realmente Falta",
+    "block4Body": "Los diarios de trading analizan qué salió mal DESPUÉS de que pierdes dinero. Las calculadoras gratis te dan un número para UNA operación. Los cursos de gurús te enseñan patrones de gráficos pero ignoran tu psicología. ARGOS es la única herramienta que combina position sizing adaptativo + análisis conductual en tiempo real + estimación matemática de edge. Antes de cada operación. No después."
+  },
+  "features": {
+    "title": "Tres Motores. Un Sistema.",
+    "safe": {
+      "title": "Protección Conservadora",
+      "body": "Criterio de Kelly adaptativo en el percentil 10. Diseñado para preservar capital. Cuando las condiciones se deterioran, SAFE reduce tu posición recomendada automáticamente.",
+      "tag": "Para: Protección de Capital"
+    },
+    "dynamic": {
+      "title": "Agresividad Controlada",
+      "body": "Kelly actualizado por inferencia Bayesiana en el percentil 25-50. Optimiza el tamaño de posición basándose en tu estimación de edge en tiempo real. Crece con tu rendimiento, se contrae con tu riesgo.",
+      "tag": "Para: Trading Activo"
+    },
+    "sniper": {
+      "title": "Oportunidades de Alta Convicción",
+      "body": "Sistema de balas usando solo beneficios verificados (House Money). Tres operaciones por bala, reset automático. Tu capital original nunca está en riesgo en modo SNIPER.",
+      "tag": "Para: Edge Demostrado"
+    },
+    "behavioral": {
+      "title": "Tus Puntos Ciegos, Cuantificados",
+      "body": "ARGOS detecta tu tilt antes que tú. Seis factores conductuales — trading de venganza, rachas perdedoras, euforia, drawdown excesivo, velocidad de operaciones y sobreconfianza — se cuantifican en tiempo real. Cuando los sesgos cognitivos se activan, tu sizing recomendado se contrae automáticamente. Las matemáticas te protegen de ti mismo.",
+      "tag": "Innovación: Ciencia Conductual × Matemáticas"
+    },
+    "coach": {
+      "title": "Tu Compañero de Riesgo",
+      "body": "Un sistema de coaching determinista integrado en la plataforma. El Coach monitoriza tu sesión, te alerta de patrones conductuales y te guía en momentos de alta presión con protocolos predefinidos. No es consejo generado por IA — son intervenciones activadas matemáticamente y revisadas legalmente, basadas en TUS reglas.",
+      "tag": "Próximamente en el MVP"
+    }
+  },
+  "howItWorks": {
+    "title": "Cómo Funciona",
+    "step1Title": "Configura",
+    "step1Body": "Define tus parámetros de riesgo — tamaño de cuenta, tolerancia máxima al drawdown, nivel de agresividad preferido y modo de trading (Market Type, Prop Firm, o simulador de Binary Options).",
+    "step2Title": "Calcula",
+    "step2Body": "Antes de cada operación, ARGOS ejecuta tus parámetros a través del sistema de tres motores con inferencia Bayesiana y análisis conductual. Recibes tu tamaño de posición recomendado en segundos.",
+    "step3Title": "Opera con Confianza",
+    "step3Body": "Ejecuta tu operación sabiendo que las matemáticas están de tu lado. ARGOS monitoriza tu sesión, se adapta a tu rendimiento y actualiza las recomendaciones en tiempo real."
+  },
+  "socialProof": {
+    "title": "Construido Sobre Matemáticas Probadas",
+    "kelly": {
+      "title": "Criterio de Kelly",
+      "subtitle": "J.L. Kelly Jr., 1956 — Bell Labs",
+      "body": "La misma fórmula usada por Renaissance Technologies y jugadores profesionales para optimizar el tamaño de apuesta. La aplicamos de forma conservadora en el percentil 10."
+    },
+    "bayes": {
+      "title": "Inferencia Bayesiana",
+      "subtitle": "Rev. Thomas Bayes, 1763 — Royal Statistical Society",
+      "body": "Actualización de probabilidad en tiempo real usada en medicina, machine learning y finanzas cuantitativas. ARGOS actualiza tu edge estimado después de cada operación."
+    },
+    "behavioral": {
+      "title": "Behavioral Finance",
+      "subtitle": "Kahneman & Tversky, 1979 — Premio Nobel de Economía",
+      "body": "La Teoría Prospectiva explica por qué los traders toman riesgos irracionales tras pérdidas. La función Ψ de ARGOS cuantifica estos sesgos y ajusta las recomendaciones en consecuencia."
+    }
+  },
+  "whoIsItFor": {
+    "title": "Para Traders Que Se Toman el Riesgo en Serio",
+    "dayTraders": {
+      "title": "Day Traders (Market Type)",
+      "body": "Forex, futuros, crypto, acciones — un sistema para todos los mercados. ARGOS adapta los cálculos de Kelly a las características de cada activo. Deja de usar el mismo tamaño de posición para EUR/USD y Bitcoin.",
+      "tag": "PRINCIPAL"
+    },
+    "propFirm": {
+      "title": "Traders de Prop Firms",
+      "body": "Tasa de fallo del 90-95% en evaluaciones, mayoritariamente por violaciones de drawdown. ARGOS dimensiona tus posiciones dinámicamente para maximizar la probabilidad de superar tu challenge sin violar nunca los límites de drawdown. Compatible con FTMO, Topstep, FundedNext y Apex.",
+      "tag": "ALTO VALOR"
+    },
+    "learners": {
+      "title": "Aprendices Serios",
+      "body": "¿Nuevo en el trading? El modo simulación de ARGOS te permite practicar gestión de riesgo con capital virtual usando los mismos motores matemáticos que usan los fondos cuantitativos. Construye disciplina antes de arriesgar dinero real.",
+      "tag": "EDUCATIVO"
+    }
+  },
+  "competitive": {
+    "title": "No Es Otro Diario de Trading",
+    "footnote": "Basado en el análisis de 47+ competidores incluyendo Edgewonk, TradeZella, TraderSync, TradesViz, FX Replay, Journalytix, TradeFuse y Tradesyncer. Algunos competidores implementan Kelly Criterion o inferencia Bayesiana individualmente. Ningún competidor combina Kelly + inferencia Bayesiana + modulación conductual cuantitativa (Ψ) como sistema pre-trade integrado."
+  },
+  "pricing": {
+    "title": "Únete al Founders Club",
+    "eyebrow": "Estamos construyendo ARGOS a la vista de todos. Así puedes ser parte.",
+    "context": "ARGOS está actualmente en desarrollo activo del MVP, con lanzamiento previsto en 2026. El Founders Club es nuestra comunidad de acceso anticipado — una forma para que traders que creen en la gestión de riesgo matemática participen en el proyecto desde el primer día. Tu apoyo financia directamente el desarrollo, y a cambio recibes acceso anticipado, voz en las funcionalidades, y beneficios garantizados cuando la plataforma completa se lance.",
+    "footer": "El Founders Club es una membresía comunitaria que apoya el desarrollo activo. NO es una suscripción a un producto terminado. La plataforma SaaS completa se lanza en 2026. Todos los miembros del Founders Club reciben su descuento bloqueado automáticamente al lanzamiento."
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes",
+    "q1": "¿ARGOS es un bot de trading o servicio de señales?",
+    "a1": "No. ARGOS es un simulador de gestión de riesgo y herramienta educativa. Calcula tamaños de posición recomendados basados en tus parámetros y datos de rendimiento. No ejecuta operaciones, no accede a tu cuenta de broker, y no proporciona señales de compra/venta.",
+    "q2": "¿Necesito conectar mi broker?",
+    "a2": "No para la versión actual. ARGOS funciona como una calculadora independiente. Introduces los parámetros de tu operación y recibes recomendaciones de position sizing. La integración con API de brokers para importación automática de datos está planificada para versiones futuras.",
+    "q3": "¿Qué diferencia a ARGOS de un diario de trading?",
+    "a3": "Los diarios de trading analizan tus operaciones después de los hechos. ARGOS interviene antes de que abras una operación calculando el tamaño de posición óptimo usando el Criterio de Kelly, inferencia Bayesiana y análisis conductual. Es la diferencia entre una autopsia y un checklist pre-vuelo.",
+    "q4": "¿ARGOS es asesoramiento financiero?",
+    "a4": "No. ARGOS es software educativo que realiza cálculos matemáticos basados en parámetros definidos por el usuario. No está autorizado para proporcionar asesoramiento financiero bajo la regulación MiFID II. Todas las decisiones de trading son responsabilidad exclusiva del usuario. Consulta nuestro disclaimer completo más abajo.",
+    "q5": "¿Qué mercados soporta ARGOS?",
+    "a5": "ARGOS soporta forex, futuros, criptomonedas y acciones a través del modo Market Type. También incluye modos especializados para evaluaciones de Prop Firms (FTMO, Topstep, FundedNext, Apex) y un simulador de entrenamiento de Binary Options.",
+    "q6": "¿Cómo se manejan mis datos?",
+    "a6": "Tus datos de trading son tu propiedad. ARGOS procesa datos localmente en tu sesión. Cumplimos completamente con el RGPD. Puedes exportar o eliminar tus datos en cualquier momento. No vendemos datos individuales de usuarios."
+  },
+  "footer": {
+    "tagline": "Gestión cuantitativa de riesgo para traders minoristas.",
+    "disclaimer": "ARGOS Quant System es software educativo de simulación para formación en gestión de riesgo. No constituye asesoramiento financiero, recomendaciones de inversión ni servicios de gestión de carteras. Todos los cálculos son modelos matemáticos con fines educativos. Los resultados simulados pasados no garantizan rendimiento futuro. Operar con instrumentos financieros implica riesgo significativo de pérdida de capital. El usuario es el único responsable de todas sus decisiones de trading. ARGOS no custodia, gestiona ni tiene acceso a los fondos del usuario."
+  }
+}

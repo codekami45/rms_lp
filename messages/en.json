@@ -1,0 +1,124 @@
+{
+  "hero": {
+    "eyebrow": "Quantitative Risk Management Simulator",
+    "headline": "The math your broker won't teach you",
+    "subheadline": "You know the feeling. A losing streak hits. Your sizing grows. The rules you set for yourself disappear. And the account you spent months building gets destroyed in one session.",
+    "body": "ARGOS quantifies your blind spots — tilt, revenge trading, overconfidence, fear — and calculates your optimal position size before every trade. Not after the damage is done. Before.",
+    "sweetSpot": "Maximum growth. Minimum probability of ruin. That's the sweet spot.",
+    "ctaPrimary": "Join the Founders Club →",
+    "ctaSecondary": "See How It Works ↓"
+  },
+  "problem": {
+    "title": "Nobody Cares About Your Capital",
+    "block1Title": "The Industry Lie",
+    "block1Body": "Trading gurus sell you strategies. Brokers sell you leverage. Signal services sell you entries. But nobody — absolutely nobody — sells you a system to protect your capital. Because your losses are their revenue.",
+    "block2Title": "The Pattern You Know Too Well",
+    "block2Body": "You tell yourself \"I'll risk 2% per trade.\" Then a losing streak hits. You double your size to recover. You skip your stop loss \"just this once.\" Three hours later, you're staring at a blown account wondering what happened. This isn't a strategy problem. It's a risk management problem. And no journal, spreadsheet, or YouTube video will fix it.",
+    "block3Title": "The Prop Firm Graveyard",
+    "block3Body": "90-95% of prop firm evaluations end in failure. Not because traders can't find good entries — but because they violate drawdown rules in moments of emotional pressure. You paid €500 for a funded account evaluation. You blew it in week 2. Sound familiar?",
+    "block4Title": "What's Actually Missing",
+    "block4Body": "Trading journals analyze what went wrong AFTER you lose money. Free calculators give you a number for ONE trade. Guru courses teach you chart patterns but ignore your psychology. ARGOS is the only tool that combines adaptive position sizing + real-time behavioral analysis + mathematical edge estimation. Before every trade. Not after."
+  },
+  "features": {
+    "title": "Three Engines. One System.",
+    "safe": {
+      "title": "Conservative Protection",
+      "body": "Adaptive Kelly Criterion at the 10th percentile. Designed for capital preservation. When conditions deteriorate, SAFE reduces your recommended position automatically.",
+      "tag": "For: Capital Protection"
+    },
+    "dynamic": {
+      "title": "Controlled Aggression",
+      "body": "Bayesian-updated Kelly at the 25th-50th percentile. Optimizes position sizing based on your real-time edge estimation. Grows with your performance, contracts with your risk.",
+      "tag": "For: Active Trading"
+    },
+    "sniper": {
+      "title": "High-Conviction Opportunities",
+      "body": "Bullet-based system using only verified profits (House Money). Three operations per bullet, automatic reset. Your original capital is never at risk in SNIPER mode.",
+      "tag": "For: Proven Edge"
+    },
+    "behavioral": {
+      "title": "Your Blind Spots, Quantified",
+      "body": "ARGOS detects your tilt before you do. Six behavioral factors — revenge trading, losing streaks, euphoria, excessive drawdown, trade speed, and overconfidence — are quantified in real-time. When cognitive biases kick in, your recommended sizing contracts automatically. The math protects you from yourself.",
+      "tag": "Innovation: Behavioral Science × Mathematics"
+    },
+    "coach": {
+      "title": "Your Risk Companion",
+      "body": "A deterministic coaching system built into the platform. The Coach monitors your session, alerts you to behavioral patterns, and guides you through high-pressure moments with pre-defined protocols. Not AI-generated advice — mathematically-triggered, legally-reviewed interventions based on YOUR rules.",
+      "tag": "Coming in MVP"
+    }
+  },
+  "howItWorks": {
+    "title": "How It Works",
+    "step1Title": "Configure",
+    "step1Body": "Set your risk parameters — account size, maximum drawdown tolerance, preferred aggressiveness level, and trading mode (Market Type, Prop Firm, or Binary Options simulator).",
+    "step2Title": "Calculate",
+    "step2Body": "Before each trade, ARGOS runs your parameters through the three-engine system with Bayesian inference and behavioral analysis. You receive your recommended position size in seconds.",
+    "step3Title": "Trade With Confidence",
+    "step3Body": "Execute your trade knowing the math is on your side. ARGOS tracks your session, adapts to your evolving performance, and updates recommendations in real-time."
+  },
+  "socialProof": {
+    "title": "Built on Proven Mathematics",
+    "kelly": {
+      "title": "Kelly Criterion",
+      "subtitle": "J.L. Kelly Jr., 1956 — Bell Labs",
+      "body": "The same formula used by Renaissance Technologies and professional gamblers to optimize bet sizing. We apply it conservatively at the 10th percentile."
+    },
+    "bayes": {
+      "title": "Bayesian Inference",
+      "subtitle": "Rev. Thomas Bayes, 1763 — Royal Statistical Society",
+      "body": "Real-time probability updating used in medicine, machine learning, and quantitative finance. ARGOS updates your estimated edge after every trade."
+    },
+    "behavioral": {
+      "title": "Behavioral Finance",
+      "subtitle": "Kahneman & Tversky, 1979 — Nobel Prize in Economics",
+      "body": "Prospect Theory explains why traders take irrational risks after losses. ARGOS's Ψ function quantifies these biases and adjusts recommendations accordingly."
+    }
+  },
+  "whoIsItFor": {
+    "title": "Built For Traders Who Take Risk Seriously",
+    "dayTraders": {
+      "title": "Day Traders (Market Type)",
+      "body": "Forex, futures, crypto, stocks — one system for all markets. ARGOS adapts Kelly calculations to each asset's characteristics. Stop using the same position size for EUR/USD and Bitcoin.",
+      "tag": "PRIMARY"
+    },
+    "propFirm": {
+      "title": "Prop Firm Traders",
+      "body": "90-95% failure rate in evaluations, mostly from drawdown violations. ARGOS dynamically sizes your positions to maximize the probability of passing your challenge while never violating drawdown limits. Compatible with FTMO, Topstep, FundedNext, and Apex.",
+      "tag": "HIGH VALUE"
+    },
+    "learners": {
+      "title": "Serious Learners",
+      "body": "New to trading? ARGOS's simulation mode lets you practice risk management with virtual capital using the same mathematical engines used by quant funds. Build discipline before risking real money.",
+      "tag": "EDUCATIONAL"
+    }
+  },
+  "competitive": {
+    "title": "Not Another Trading Journal",
+    "footnote": "Based on analysis of 47+ competitors including Edgewonk, TradeZella, TraderSync, TradesViz, FX Replay, Journalytix, TradeFuse, and Tradesyncer. Some competitors implement Kelly Criterion or Bayesian inference individually. No competitor combines Kelly + Bayesian inference + quantitative behavioral modulation (Ψ) as an integrated pre-trade system."
+  },
+  "pricing": {
+    "title": "Join the Founders Club",
+    "eyebrow": "We're building ARGOS in public. Here's how you can be part of it.",
+    "context": "ARGOS is currently in active MVP development, targeting launch in 2026. The Founders Club is our early access community — a way for traders who believe in mathematical risk management to participate in the project from day one. Your support directly funds development, and in return, you get early access, input on features, and guaranteed benefits when the full platform launches.",
+    "footer": "The Founders Club is a community membership supporting active development. It is NOT a subscription to a finished product. Full SaaS platform launches in 2026. All Founders Club members receive their locked discount automatically upon launch."
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "q1": "Is ARGOS a trading bot or signal service?",
+    "a1": "No. ARGOS is a risk management simulator and educational tool. It calculates recommended position sizes based on your parameters and performance data. It does not execute trades, access your broker account, or provide buy/sell signals.",
+    "q2": "Do I need to connect my broker?",
+    "a2": "Not for the current version. ARGOS works as a standalone calculator. You input your trade parameters and receive position sizing recommendations. Broker API integration for automated data import is planned for future versions.",
+    "q3": "What makes ARGOS different from a trading journal?",
+    "a3": "Trading journals analyze your trades after the fact. ARGOS intervenes before you place a trade by calculating the optimal position size using Kelly Criterion, Bayesian inference, and behavioral analysis. It's the difference between a post-mortem and a pre-flight checklist.",
+    "q4": "Is ARGOS financial advice?",
+    "a4": "No. ARGOS is educational software that performs mathematical calculations based on user-defined parameters. It is not authorized to provide financial advice under MiFID II regulations. All trading decisions remain entirely the responsibility of the user. See our full disclaimer below.",
+    "q5": "What markets does ARGOS support?",
+    "a5": "ARGOS supports forex, futures, cryptocurrencies, and stocks through the Market Type mode. It also includes specialized modes for Prop Firm evaluations (FTMO, Topstep, FundedNext, Apex) and a Binary Options training simulator.",
+    "q6": "How is my data handled?",
+    "a6": "Your trading data is your property. ARGOS processes data locally in your session. We comply fully with GDPR/RGPD. You can export or delete your data at any time. We do not sell individual user data."
+  },
+  "footer": {
+    "tagline": "Quantitative risk management for retail traders.",
+    "disclaimer": "ARGOS Quant System is educational simulation software for risk management training. It does not constitute financial advice, investment recommendations, or portfolio management services. All calculations are mathematical models for educational purposes. Past simulated results do not guarantee future performance. Trading financial instruments involves significant risk of capital loss. The user is solely responsible for all trading decisions. ARGOS does not hold, manage, or have access to user funds."
+  }
+}
